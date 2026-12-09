@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Special Madam Ji ❤️</title>
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+body{
+ min-height:100vh;
+ font-family:'Segoe UI',sans-serif;
+ color:white;
+ background:
+ radial-gradient(circle at 15% 15%,#e52c91 0%,transparent 35%),
+ radial-gradient(circle at 85% 85%,#7628c9 0%,transparent 40%),
+ linear-gradient(135deg,#100219,#35052e,#750d4e);
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ overflow-x:hidden;
+ padding:15px;
+}
+
+/* Sparkle Background */
+.stars{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ radial-gradient(#fff 1px,transparent 1px),
+ radial-gradient(#ffb6da 2px,transparent 2px);
+ background-size:45px 45px,95px 95px;
+ opacity:.35;
+ animation:twinkle 4s infinite alternate;
+}
+
+@keyframes twinkle{
+ from{opacity:.15}
+ to{opacity:.45}
+}
+
+/* Floating Decoration */
+.float{
+ position:fixed;
+ bottom:-50px;
+ pointer-events:none;
+ z-index:0;
+ animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+ to{
+  transform:translateY(-115vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+/* Main Card */
+.page{
+ display:none;
+ position:relative;
+ z-index:2;
+ width:100%;
+ max-width:850px;
+ min-height:570px;
+ padding:45px 30px;
+ border:1px solid #ff9acb;
+ border-radius:30px;
+ background:linear-gradient(135deg,
+ rgba(83,12,66,.91),
+ rgba(22,4,33,.94));
+ box-shadow:
+ 0 0 20px #ff2998,
+ 0 0 55px #bd2b8b55,
+ inset 0 0 30px #ffb1df18;
+ text-align:center;
+ animation:pageShow .7s ease;
+}
+
+.page.active{
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+}
+
+@keyframes pageShow{
+ from{opacity:0;transform:translateY(35px) scale(.96)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* Panda */
+.panda{
+ font-size:110px;
+ margin:12px;
+ display:block;
+ filter:drop-shadow(0 0 15px #ff8acb);
+ animation:pandaMove 2.5s infinite ease-in-out;
+}
+
+@keyframes pandaMove{
+ 0%,100%{transform:translateY(0) rotate(-3deg)}
+ 50%{transform:translateY(-13px) rotate(3deg)}
+}
+
+/* Text */
+h1{
+ color:#ffb3dc;
+ font-size:37px;
+ margin:14px 0;
+ text-shadow:0 0 12px #ff268f,0 0 25px #ff268f;
+}
+
+h2{
+ color:#ffe1f0;
+ font-size:23px;
+ margin:12px 0;
+}
+
+p{
+ font-size:17px;
+ color:#fff0f8;
+ line-height:1.9;
+ margin:10px 0;
+}
+
+.line{
+ width:110px;
+ height:3px;
+ background:linear-gradient(90deg,transparent,#ff9dce,transparent);
+ margin:12px;
+}
+
+/* Glowing Message */
+.message{
+ width:100%;
+ max-width:550px;
+ border:1px solid #ff80be;
+ border-radius:22px;
+ padding:22px;
+ margin:20px 0;
+ background:rgba(255,255,255,.06);
+ box-shadow:0 0 20px #ff339b55;
+}
+
+/* Buttons */
+button{
+ border:1px solid #ffd0e7;
+ border-radius:40px;
+ padding:14px 28px;
+ margin:10px 5px;
+ color:white;
+ font-size:16px;
+ font-weight:bold;
+ cursor:pointer;
+ background:linear-gradient(45deg,#ff278b,#bc32d5);
+ box-shadow:0 0 18px #ff3c9d;
+ transition:.3s;
+}
+
+button:hover{
+ transform:scale(1.08);
+ box-shadow:0 0 30px #ff77ba;
+}
+
+.back{
+ background:rgba(255,255,255,.12);
+ box-shadow:none;
+}
+
+.tag{
+ position:absolute;
+ top:17px;
+ left:20px;
+ font-size:13px;
+ padding:8px 15px;
+ border:1px solid #ff91c7;
+ border-radius:30px;
+ color:#ffc8e3;
+ background:#8c155e66;
+}
+
+.foot{
+ font-size:11px;
+ letter-spacing:3px;
+ color:#ffb7d9;
+ margin-top:22px;
+}
+
+.big-love{
+ font-size:clamp(38px,8vw,65px);
+ color:#ff8cc8;
+ text-shadow:0 0 12px #ff2496,0 0 35px #ff2496;
+ animation:loveGlow 1.5s infinite alternate;
+}
+
+@keyframes loveGlow{
+ from{transform:scale(1)}
+ to{transform:scale(1.08);text-shadow:0 0 35px #ff3d9d}
+}
+
+#answer{
+ color:#ffd0e8;
+ margin:15px;
+ font-weight:bold;
+ line-height:1.7;
+}
+
+@media(max-width:600px){
+ .page{
+  min-height:650px;
+  padding:55px 18px 30px;
+ }
+ .panda{font-size:90px}
+ h1{font-size:29px}
+ h2{font-size:20px}
+ p{font-size:15px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p1">
+ <div class="tag">PAGE 1 / 6 💗</div>
+
+ <div class="panda">🐼💝</div>
+
+ <h1>Dear Madam Ji</h1>
+ <div class="line"></div>
+
+ <h2>Aapke Liye Ek Surprise 🌹</h2>
+
+ <div class="message">
+  <p>Aaj kuch special kehna hai...</p>
+  <p>Is chhoti si website ke har page par ek special message hai. ❤️</p>
+ </div>
+
+ <button onclick="go(2)">Open My Surprise 💌</button>
+
+ <div class="foot">MADE WITH LOVE & RESPECT</div>
+</section>
+
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+ <div class="tag">PAGE 2 / 6 💗</div>
+
+ <div class="panda">🐼🌹</div>
+
+ <h1>You Are Special</h1>
+ <div class="line"></div>
+
+ <div class="message">
+  <p>Aapki achhi baatein aur aapka nature bahut achha hai.</p>
+  <p>Aapki guidance aur support hamesha yaad rahega.</p>
+  <h2>Aap Hamesha Khush Rahein! ✨</h2>
+ </div>
+
+ <button class="back" onclick="go(1)">← Back</button>
+ <button onclick="go(3)">Next Surprise ➜</button>
+</section>
+
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+ <div class="tag">PAGE 3 / 6 💗</div>
+
+ <div class="panda">🐼💕</div>
+
+ <h1>My Special Feelings</h1>
+ <div class="line"></div>
+
+ <div class="message">
+  <p>Kabhi-kabhi kuch baatein dil mein reh jaati hain.</p>
+  <p>Aaj main aapse apne dil ki ek baat share karna chahta hoon.</p>
+  <h2>❤️ Aap Bahut Special Hain ❤️</h2>
+ </div>
+
+ <button class="back" onclick="go(2)">← Back</button>
+ <button onclick="go(4)">Aage Dekhiye ➜</button>
+</section>
+
+
+<!-- PAGE 4 -->
+<section class="page" id="p4">
+ <div class="tag">PAGE 4 / 6 💗</div>
+
+ <div class="panda">🐼❤️🐼</div>
+
+ <h1>Madam Ji...</h1>
+ <div class="line"></div>
+
+ <h2>Can I Tell You Something?</h2>
+
+ <div class="message">
+  <p>Mere dil mein aapke liye ek special feeling hai.</p>
+  <p>Main kaafi samay se aapse ye baat kehna chahta tha.</p>
+ </div>
+
+ <button onclick="go(5)">Yes, Tell Me ❤️</button>
+</section>
+
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+ <div class="tag">PAGE 5 / 6 💗</div>
+
+ <div class="panda">🐼💖</div>
+
+ <h1>Three Special Words</h1>
+ <div class="line"></div>
+
+ <div class="message">
+  <h2>Teen shabd hain...</h2>
+  <p>Jo main aapse kehna chahta hoon.</p>
+  <div class="heart big-love">I LOVE YOU❤️</div>
+  <p>Bas ek page aur...</p>
+ </div>
+
+ <button onclick="go(6)">Open Final Message 💌</button>
+</section>
+
+
+<!-- PAGE 6 -->
+<section class="page" id="p6">
+ <div class="tag">PAGE 6 / 6 💗</div>
+
+ <div class="panda">🐼🌹🐼</div>
+
+ <h1 class="big-love">I LOVE YOU</h1>
+
+ <h2>Dear Madam Ji ❤️</h2>
+
+ <div class="line"></div>
+
+ <div class="message">
+  <p>Aap mujhe bahut achhi lagti hain.</p>
+  <p>Main apni feelings aapse share karna chahta tha.</p>
+  <h2>🐼 You Are Special 🐼</h2>
+  <p>Aapka jawab jo bhi ho, main aapki respect hamesha karunga. 🌷</p>
+ </div>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSfymIzWVEAepHBebo923WBf8j-pIKBZ_tU6DQtpA2sMwRWkDg/viewform?usp=publish-editor"
+   target="_blank">
+   <button>Apna Jawab Dein ❤️</button>
+</a> 💗</button>
+
+ 
+
+ <div id="answer"></div>
+
+ <button class="back" onclick="go(1)">↻ Start Again</button>
+
+ <div class="foot">ALWAYS KEEP SMILING ❤️</div>
+</section>
+
+
+<script>
+function go(n){
+ document.querySelectorAll('.page').forEach(page=>{
+  page.classList.remove('active');
+ });
+ document.getElementById('p'+n).classList.add('active');
+ window.scrollTo(0,0);
+}
+
+function reply(message){
+ document.getElementById('answer').innerText=message;
+}
+
+// Floating Hearts, Roses and Sparkles
+const items=['❤️','💕','🌹','✨','🌸','💗','🐼'];
+
+setInterval(()=>{
+ const item=document.createElement('div');
+ item.className='float';
+ item.innerText=items[Math.floor(Math.random()*items.length)];
+ item.style.left=Math.random()*100+'vw';
+ item.style.fontSize=(18+Math.random()*25)+'px';
+ item.style.animationDuration=(5+Math.random()*6)+'s';
+
+ document.body.appendChild(item);
+
+ setTimeout(()=>item.remove(),11000);
+},450);
+</script>
+
+</body>
+</html>
