@@ -18,9 +18,9 @@ body{
  font-family:'Segoe UI',sans-serif;
  color:white;
  background:
- radial-gradient(circle at 15% 15%,#e52c91 0%,transparent 35%),
- radial-gradient(circle at 85% 85%,#7628c9 0%,transparent 40%),
- linear-gradient(135deg,#100219,#35052e,#750d4e);
+ radial-gradient(circle at 15% 15%,#87cefa 0%,transparent 35%),
+ radial-gradient(circle at 85% 85%,#f8b9d4 0%,transparent 40%),
+ linear-gradient(135deg,#102d50,#345d85,#f3bcd5);
  display:flex;
  justify-content:center;
  align-items:center;
@@ -35,7 +35,7 @@ body{
  pointer-events:none;
  background-image:
  radial-gradient(#fff 1px,transparent 1px),
- radial-gradient(#ffb6da 2px,transparent 2px);
+ radial-gradient(#ffd9e9 2px,transparent 2px);
  background-size:45px 45px,95px 95px;
  opacity:.35;
  animation:twinkle 4s infinite alternate;
@@ -71,15 +71,15 @@ body{
  max-width:850px;
  min-height:570px;
  padding:45px 30px;
- border:1px solid #ff9acb;
+ border:1px solid #c5eaff;
  border-radius:30px;
  background:linear-gradient(135deg,
- rgba(83,12,66,.91),
- rgba(22,4,33,.94));
+ rgba(35,85,125,.93),
+ rgba(75,65,100,.94));
  box-shadow:
- 0 0 20px #ff2998,
- 0 0 55px #bd2b8b55,
- inset 0 0 30px #ffb1df18;
+ 0 0 20px #87cefa,
+ 0 0 55px #f5b9d455,
+ inset 0 0 30px #d8efff18;
  text-align:center;
  animation:pageShow .7s ease;
 }
@@ -101,7 +101,7 @@ body{
  font-size:110px;
  margin:12px;
  display:block;
- filter:drop-shadow(0 0 15px #ff8acb);
+ filter:drop-shadow(0 0 15px #b9e7ff);
  animation:pandaMove 2.5s infinite ease-in-out;
 }
 
@@ -112,21 +112,21 @@ body{
 
 /* Text */
 h1{
- color:#ffb3dc;
+ color:#d9efff;
  font-size:37px;
  margin:14px 0;
- text-shadow:0 0 12px #ff268f,0 0 25px #ff268f;
+ text-shadow:0 0 12px #79caff,0 0 25px #79caff;
 }
 
 h2{
- color:#ffe1f0;
+ color:#ffe0ed;
  font-size:23px;
  margin:12px 0;
 }
 
 p{
  font-size:17px;
- color:#fff0f8;
+ color:#fff2f8;
  line-height:1.9;
  margin:10px 0;
 }
@@ -134,7 +134,7 @@ p{
 .line{
  width:110px;
  height:3px;
- background:linear-gradient(90deg,transparent,#ff9dce,transparent);
+ background:linear-gradient(90deg,transparent,#bde8ff,#ffc8df,transparent);
  margin:12px;
 }
 
@@ -142,17 +142,17 @@ p{
 .message{
  width:100%;
  max-width:550px;
- border:1px solid #ff80be;
+ border:1px solid #c4e8ff;
  border-radius:22px;
  padding:22px;
  margin:20px 0;
- background:rgba(255,255,255,.06);
- box-shadow:0 0 20px #ff339b55;
+ background:rgba(255,255,255,.08);
+ box-shadow:0 0 20px #a9dcff55;
 }
 
 /* Buttons */
 button{
- border:1px solid #ffd0e7;
+ border:1px solid #ffe0ee;
  border-radius:40px;
  padding:14px 28px;
  margin:10px 5px;
@@ -160,18 +160,18 @@ button{
  font-size:16px;
  font-weight:bold;
  cursor:pointer;
- background:linear-gradient(45deg,#ff278b,#bc32d5);
- box-shadow:0 0 18px #ff3c9d;
+ background:linear-gradient(45deg,#65bdf5,#f3a9ca);
+ box-shadow:0 0 18px #9bd9ff;
  transition:.3s;
 }
 
 button:hover{
  transform:scale(1.08);
- box-shadow:0 0 30px #ff77ba;
+ box-shadow:0 0 30px #ffc5df;
 }
 
 .back{
- background:rgba(255,255,255,.12);
+ background:rgba(220,235,255,.18);
  box-shadow:none;
 }
 
@@ -181,33 +181,33 @@ button:hover{
  left:20px;
  font-size:13px;
  padding:8px 15px;
- border:1px solid #ff91c7;
+ border:1px solid #c7e8ff;
  border-radius:30px;
- color:#ffc8e3;
- background:#8c155e66;
+ color:#e0f3ff;
+ background:#659ac866;
 }
 
 .foot{
  font-size:11px;
  letter-spacing:3px;
- color:#ffb7d9;
+ color:#ffd5e7;
  margin-top:22px;
 }
 
 .big-love{
  font-size:clamp(38px,8vw,65px);
- color:#ff8cc8;
- text-shadow:0 0 12px #ff2496,0 0 35px #ff2496;
+ color:#ffc1dd;
+ text-shadow:0 0 12px #8acfff,0 0 35px #f6a9ce;
  animation:loveGlow 1.5s infinite alternate;
 }
 
 @keyframes loveGlow{
  from{transform:scale(1)}
- to{transform:scale(1.08);text-shadow:0 0 35px #ff3d9d}
+ to{transform:scale(1.08);text-shadow:0 0 35px #a5dfff}
 }
 
 #answer{
- color:#ffd0e8;
+ color:#ffe0ee;
  margin:15px;
  font-weight:bold;
  line-height:1.7;
@@ -233,12 +233,9 @@ button:hover{
 <!-- PAGE 1 -->
 <section class="page active" id="p1">
  <div class="tag">PAGE 1 / 6 💗</div>
-
  <div class="panda">🐼💝</div>
-
  <h1>Dear Madam Ji</h1>
  <div class="line"></div>
-
  <h2>Aapke Liye Ek Surprise 🌹</h2>
 
  <div class="message">
@@ -247,17 +244,13 @@ button:hover{
  </div>
 
  <button onclick="go(2)">Open My Surprise 💌</button>
-
  <div class="foot">MADE WITH LOVE & RESPECT</div>
 </section>
-
 
 <!-- PAGE 2 -->
 <section class="page" id="p2">
  <div class="tag">PAGE 2 / 6 💗</div>
-
  <div class="panda">🐼🌹</div>
-
  <h1>You Are Special</h1>
  <div class="line"></div>
 
@@ -271,13 +264,10 @@ button:hover{
  <button onclick="go(3)">Next Surprise ➜</button>
 </section>
 
-
 <!-- PAGE 3 -->
 <section class="page" id="p3">
  <div class="tag">PAGE 3 / 6 💗</div>
-
  <div class="panda">🐼💕</div>
-
  <h1>My Special Feelings</h1>
  <div class="line"></div>
 
@@ -291,16 +281,12 @@ button:hover{
  <button onclick="go(4)">Aage Dekhiye ➜</button>
 </section>
 
-
 <!-- PAGE 4 -->
 <section class="page" id="p4">
  <div class="tag">PAGE 4 / 6 💗</div>
-
  <div class="panda">🐼❤️🐼</div>
-
  <h1>Madam Ji...</h1>
  <div class="line"></div>
-
  <h2>Can I Tell You Something?</h2>
 
  <div class="message">
@@ -311,37 +297,30 @@ button:hover{
  <button onclick="go(5)">Yes, Tell Me ❤️</button>
 </section>
 
-
 <!-- PAGE 5 -->
 <section class="page" id="p5">
  <div class="tag">PAGE 5 / 6 💗</div>
-
  <div class="panda">🐼💖</div>
-
  <h1>Three Special Words</h1>
  <div class="line"></div>
 
  <div class="message">
   <h2>Teen shabd hain...</h2>
   <p>Jo main aapse kehna chahta hoon.</p>
-  <div class="heart big-love">I LOVE YOU❤️</div>
+  <div class="heart big-love">I LOVE YOU ❤️</div>
   <p>Bas ek page aur...</p>
  </div>
 
  <button onclick="go(6)">Open Final Message 💌</button>
 </section>
 
-
 <!-- PAGE 6 -->
 <section class="page" id="p6">
  <div class="tag">PAGE 6 / 6 💗</div>
-
  <div class="panda">🐼🌹🐼</div>
 
  <h1 class="big-love">I LOVE YOU</h1>
-
  <h2>Dear Madam Ji ❤️</h2>
-
  <div class="line"></div>
 
  <div class="message">
@@ -352,19 +331,10 @@ button:hover{
  </div>
 
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSfymIzWVEAepHBebo923WBf8j-pIKBZ_tU6DQtpA2sMwRWkDg/viewform?usp=publish-editor"
-   target="_blank">
-   <button>Apna Jawab Dein ❤️</button>
-</a> 💗</button>
-
- 
-
- <div id="answer"></div>
-
- <button class="back" onclick="go(1)">↻ Start Again</button>
-
- <div class="foot">ALWAYS KEEP SMILING ❤️</div>
-</section>
-
+   target="_blank"
+   rel="noopener noreferrer">
+   <button type="button">Apna Jawab Dein ❤️</button>
+</a>
 
 <script>
 function go(n){
@@ -398,3 +368,4 @@ setInterval(()=>{
 
 </body>
 </html>
+
